@@ -5,33 +5,49 @@
 ---
 
 ### About Me
-Dual-degree undergraduate pursuing **B.Sc. (Hons.) in Data Science & AI at IIT Guwahati** and **B.Tech. in Electronics & Computer Engineering (ECE) at BML Munjal University**. Focused on production AI agents, edge-deployed full-stack infrastructure, and applied ML research.
 
-- **Flagship Build:** **OrbitDesk** — privacy-first AI agent orchestrating 9 Google Workspace apps with 11-provider BYOK failover and Remote MCP on Cloudflare Workers + D1 SQLite.
-- **Active Research:** Unifying driving kinematics, charging psychology, and physical grounding for LLM-based EV driver behavior analysis, alongside V2V communication systems.
+Undergraduate pursuing dual degrees in **Data Science & AI (IIT Guwahati)** and **Electronics & Computer Engineering (BML Munjal University)**. I design fault-tolerant AI agent infrastructure, edge-deployed web services, and hardware-integrated software systems.
+
+- **Primary Focus:** Multi-provider LLM routing, Remote MCP servers, and low-latency edge APIs.
+- **Open to:** Systems engineering internships, applied AI research collaborations, and hackathon teams.
 
 ---
 
 ### Tech Stack
 <div align="center">
-  <img width="100%" src="./assets/tech-stack.svg" alt="Tech Stack Badges" />
+  <img width="100%" src="./assets/tech-stack.svg" alt="Tech Stack" />
 </div>
 
 ---
 
-### Featured Projects & Research
+### Selected Engineering & Research
 
-| Project | Stack | Scope |
-| :--- | :--- | :--- |
-| **OrbitDesk** *(Private)* | TypeScript, Cloudflare Workers, D1, OAuth 2.1 + PKCE, MCP | Live chat-first AI agent across 9 Google Workspace apps with 11-provider BYOK failover |
-| **[HostelXpress](https://github.com/Anubhav-Sharma888/hostelxpress)** | Linux, TypeScript, Python, FastAPI, Supabase, Razorpay | Autonomous last-mile hostel delivery: student app, FastAPI backend, UPI payments, and authenticated compartment unlock |
-| **[LifeTrack](https://github.com/Anubhav-Sharma888/lifetrack)** | Kotlin, Jetpack Compose, Room, SQLCipher | Offline-first Android habit tracker with zero accounts, cloud sync, or tracking |
-| **MindScript** *(Private)* | PaddleOCR, WhisperX, AI Personalization | End-to-end JEE/NEET prep platform integrating with existing coaching classroom A/V feeds |
-| **EV & V2V Research** | LLMs, Kinematics Modeling, V2V Comms | Unpublished IEEE paper on LLM-based EV driver behavior analysis and V2V systems |
+**1. OrbitDesk — Multi-Provider Workspace Agent** `[Private Core]`
+- **Stack:** TypeScript · Cloudflare Workers · D1 · OAuth 2.1 + PKCE · Remote MCP
+- **What it solves:** Unifies 9 Google Workspace apps behind a chat-first live agent with 11-provider BYOK failover and human-in-the-loop safety gates.
+- **Verified Engineering Benchmarks:** 48 ms Worker startup · 1.63 ms local D1 RPC · 32 Remote MCP tools (21 core + 11 Workspace) · 316/316 unit + 35/35 Playwright E2E tests · AES-256-GCM per-tenant isolation.
+
+**2. HostelXpress — Autonomous Campus Delivery System**
+- **Stack:** React Native · Expo (SDK 58) · TypeScript · Python · FastAPI · Supabase (PostgreSQL) · Razorpay UPI · TLS MQTT
+- **What it solves:** Coordinates last-mile campus rover deliveries with UPI checkout and hardware-authenticated compartment unlocking.
+- **Proof & Artifacts:** [Source Code](https://github.com/Anubhav-Sharma888/hostelxpress) · [UI Showcase](https://github.com/Anubhav-Sharma888/hostelxpress#visual-showcase--v190-dual-world-ui-daylight-ceramic-spatial--chromatic-dusk-glass) · [Design Spec](https://github.com/Anubhav-Sharma888/hostelxpress/blob/main/docs/design/v2-studio-editorial.md) · [Hardware Handoff](https://github.com/Anubhav-Sharma888/hostelxpress/blob/main/docs/hardware-handoff.md) · [Releases](https://github.com/Anubhav-Sharma888/hostelxpress/releases)
+
+**3. LifeTrack — Encrypted Offline-First Android Habit Tracker**
+- **Stack:** Kotlin · Jetpack Compose · Material 3 · Hilt · Room · SQLCipher · Biometric
+- **What it solves:** Provides encrypted, offline-first habit analytics and focus tracking with zero accounts, cloud sync, or telemetry.
+- **Proof & Artifacts:** [Source Code](https://github.com/Anubhav-Sharma888/lifetrack) · [APK Release (v3.1.0)](https://github.com/Anubhav-Sharma888/lifetrack/releases) · [UI Walkthrough](https://github.com/Anubhav-Sharma888/lifetrack#visual-walkthrough-all-core--v31-screens)
+
+**4. MindScript — Classroom A/V Study Pipeline** `[Private Core]`
+- **Stack:** PaddleOCR · WhisperX · Python · LLM Personalization
+- **What it solves:** Integrates with existing coaching classroom A/V feeds to convert recorded lectures and board notes into structured, searchable JEE/NEET revision modules.
+
+**5. EV Kinematics & V2V Behavior Modeling** `[Active Research · Draft in Progress]`
+- **Stack:** Python · LLMs · Vehicle Kinematics · V2V Communication
+- **What it solves:** Couples driving kinematics, charging psychology, and physical grounding to analyze EV driver behavior alongside V2V communication systems.
 
 ---
 
-### 3D Contribution Profile
+### Contribution Activity & Telemetry
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
@@ -40,9 +56,6 @@ Dual-degree undergraduate pursuing **B.Sc. (Hons.) in Data Science & AI at IIT G
   </picture>
 </div>
 
----
-
-### Live GitHub Telemetry
 <div align="center">
   <img height="175" src="./profile/stats.svg" alt="Anubhav's GitHub Stats" />
   <img height="175" src="./profile/top-langs.svg" alt="Top Languages" />
