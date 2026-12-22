@@ -1,58 +1,55 @@
-# Hi, I'm Anubhav Sharma
-
-```text
-anubhav@github:~$ whoami
-Name      : Anubhav Sharma
-Education : Dual-Degree — B.Sc. (Hons.) in Data Science & AI @ IIT Guwahati
-            B.Tech. in Electronics & Computer Engineering (ECE) @ BML Munjal University
-Focus     : AI Agents, Edge-Cloud Full-Stack Systems & Autonomous Robotics
-Research  : LLM-based EV Driver Behavior Analysis & V2V Communication
-Languages : TypeScript | Python | Kotlin | C
-```
+<div align="center">
+  <img width="100%" src="./assets/banner.svg" alt="Anubhav Sharma Banner" />
+</div>
 
 ---
 
 ### About Me
+Dual-degree undergraduate pursuing **B.Sc. (Hons.) in Data Science & AI at IIT Guwahati** and **B.Tech. in Electronics & Computer Engineering (ECE) at BML Munjal University**. Focused on production AI agents, edge-deployed full-stack infrastructure, and applied ML research.
 
-I'm a dual-degree engineering and AI student building **privacy-first AI agents**, **edge-cloud architectures**, and **autonomous campus systems**.
-
-- **Flagship Build:** **OrbitDesk** — Chat-First, privacy-first live AI agent for 9 Google Workspace apps with 11-provider BYOK failover and universal Remote MCP.
-- **Research:** Ongoing work on **LLM-based EV driver behavior analysis** and **Vehicle-to-Vehicle (V2V) communication**.
-- **Core Philosophy:** Build fast, verifiable, user-sovereign software from microcontroller/Android edges up to serverless cloud workers.
+- **Flagship Build:** **OrbitDesk** — privacy-first AI agent orchestrating 9 Google Workspace apps with 11-provider BYOK failover and Remote MCP on Cloudflare Workers + D1 SQLite.
+- **Active Research:** Unifying driving kinematics, charging psychology, and physical grounding for LLM-based EV driver behavior analysis, alongside V2V communication systems.
 
 ---
 
 ### Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `TypeScript` · `Python` · `Kotlin` · `C` |
-| **Backend & Edge** | `Node.js` · `Cloudflare Workers` · `D1 SQLite` · `FastAPI` |
-| **Mobile & Automation** | `Android` · `Playwright` · `Google Apps Script` |
-| **Systems & Tooling** | `Linux` · `Git` · `GitHub` · `OAuth 2.1 + PKCE` · `Remote MCP` |
+<div align="center">
+  <img width="100%" src="./assets/tech-stack.svg" alt="Tech Stack Badges" />
+</div>
 
 ---
 
 ### Featured Projects & Research
 
-| Project | Description | Tech Stack |
+| Project | Stack | Scope |
 | :--- | :--- | :--- |
-| **OrbitDesk** *(Flagship)* | Chat-First, privacy-first live AI agent for 9 Google Workspace apps, 11-provider BYOK failover, and universal Remote MCP. | `TypeScript` · `Cloudflare Workers` · `D1 SQLite` · `OAuth 2.1 + PKCE` · `Android/PWA` |
-| **[HostelXpress](https://github.com/Anubhav-Sharma888/hostelxpress)** | Autonomous last-mile campus delivery robot web app with student ordering, payments, and device communication interface. | `Python` · `FastAPI` · `TypeScript` · `Robotics` |
-| **[LifeTrack](https://github.com/Anubhav-Sharma888/lifetrack)** | Offline-first Android habit & life tracker with encrypted local persistence. | `Kotlin` · `Android` · `Room DB` · `SQLCipher` |
-| **MindScript** | AI-powered JEE/NEET classroom preparation platform across web, backend, and edge services. | `TypeScript` · `Edge` · `AI` |
-| **EV & V2V Research** | Ongoing research in LLM-based electric vehicle driver behavior analysis and V2V communication. | `Python` · `LLMs` · `V2V Systems` |
+| **OrbitDesk** *(Private)* | TypeScript, Cloudflare Workers, D1, OAuth 2.1 + PKCE, MCP | Live chat-first AI agent across 9 Google Workspace apps with 11-provider BYOK failover |
+| **[HostelXpress](https://github.com/Anubhav-Sharma888/hostelxpress)** | Linux, TypeScript, Python, FastAPI, Supabase, Razorpay | Autonomous last-mile hostel delivery: student app, FastAPI backend, UPI payments, and authenticated compartment unlock |
+| **[LifeTrack](https://github.com/Anubhav-Sharma888/lifetrack)** | Kotlin, Jetpack Compose, Room, SQLCipher | Offline-first Android habit tracker with zero accounts, cloud sync, or tracking |
+| **MindScript** *(Private)* | PaddleOCR, WhisperX, AI Personalization | End-to-end JEE/NEET prep platform integrating with existing coaching classroom A/V feeds |
+| **EV & V2V Research** | LLMs, Kinematics Modeling, V2V Comms | Unpublished IEEE paper on LLM-based EV driver behavior analysis and V2V systems |
 
 ---
 
-### GitHub Highlights & Activity
-
-- **270+ Contributions** in the past year across AI agents, full-stack web apps, edge workers, and Android.
-- **GitHub Achievements:** `Pull Shark` · `YOLO` · `GitHub PRO`
-- **Pinned Repositories:** [HostelXpress](https://github.com/Anubhav-Sharma888/hostelxpress) · [LifeTrack](https://github.com/Anubhav-Sharma888/lifetrack)
+### 3D Contribution Profile
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img width="100%" alt="3D Contribution Graph" src="./profile-3d-contrib/profile-green-animate.svg" />
+  </picture>
+</div>
 
 ---
 
-### Connect
+### Live GitHub Telemetry
+<div align="center">
+  <img height="175" src="./profile/stats.svg" alt="Anubhav's GitHub Stats" />
+  <img height="175" src="./profile/top-langs.svg" alt="Top Languages" />
+</div>
 
-- **GitHub:** [github.com/Anubhav-Sharma888](https://github.com/Anubhav-Sharma888)
+---
+
+<div align="center">
+  <img width="100%" src="./assets/footer.svg" alt="Anubhav Sharma Footer" />
+</div>
