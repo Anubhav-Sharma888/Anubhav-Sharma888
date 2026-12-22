@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="100%" role="img" aria-label="Anubhav Sharma Footer">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2" />
+      <stop offset="50%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect x="0" y="0" width="1200" height="84" rx="14" />
+    </clipPath>
+    <style>
+      .ft { font: 600 13px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; fill: #E2E8F0; letter-spacing: 1.2px; }
+    </style>
+  </defs>
+  <g clip-path="url(#fclip)">
+    <rect x="0" y="0" width="1200" height="84" fill="url(#fbg)" />
+    <path fill="#38BDF8" fill-opacity="0.14" d="M0,26 C200,56 400,4 600,26 C800,56 1000,4 1200,26 C1400,56 1600,4 1800,26 L1800,0 L0,0 Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="12s" repeatCount="indefinite" />
+    </path>
+    <text class="ft" x="600" y="54" text-anchor="middle">ANUBHAV SHARMA  •  IIT GUWAHATI &amp; BMU  •  SYSTEMS &amp; AI ENGINEERING</text>
+  </g>
+</svg>
