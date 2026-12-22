@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" role="img" aria-label="Anubhav Sharma Profile Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="52%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0891B2" />
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="1200" height="260" rx="16" />
+    </clipPath>
+    <style>
+      .title { font: 800 50px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #F8FAFC; }
+      .sub { font: 500 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #CBD5E1; }
+      .pill { font: 700 12px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; fill: #7DD3FC; letter-spacing: 1.4px; }
+      .term { font: 600 15.5px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; fill: #38BDF8; }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; }
+      .t1 { animation: cycle1 12s infinite; }
+      .t2 { opacity: 0; animation: cycle2 12s infinite; }
+      .t3 { opacity: 0; animation: cycle3 12s infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      @keyframes cycle1 { 0%, 28% { opacity: 1; } 33%, 96% { opacity: 0; } 100% { opacity: 1; } }
+      @keyframes cycle2 { 0%, 31% { opacity: 0; } 35%, 62% { opacity: 1; } 67%, 100% { opacity: 0; } }
+      @keyframes cycle3 { 0%, 65% { opacity: 0; } 69%, 95% { opacity: 1; } 100% { opacity: 0; } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="260" fill="url(#bg)" />
+    <path fill="#38BDF8" fill-opacity="0.10" d="M0,205 C200,165 400,245 600,205 C800,165 1000,245 1200,205 C1400,165 1600,245 1800,205 L1800,260 L0,260 Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="10s" repeatCount="indefinite" />
+    </path>
+    <path fill="#F8FAFC" fill-opacity="0.07" d="M0,222 C200,250 400,185 600,222 C800,250 1000,185 1200,222 C1400,250 1600,185 1800,222 L1800,260 L0,260 Z">
+      <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="14s" repeatCount="indefinite" />
+    </path>
+    <rect x="425" y="26" width="350" height="28" rx="14" fill="#0F172A" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.45" />
+    <circle class="pulse" cx="448" cy="40" r="4.5" fill="#22D3EE" />
+    <text class="pill" x="608" y="44" text-anchor="middle">AI AGENTS · EDGE SYSTEMS · ML R&amp;D</text>
+    <text class="title" x="600" y="114" text-anchor="middle">Anubhav Sharma</text>
+    <text class="sub" x="600" y="148" text-anchor="middle">Dual-Degree: Data Science &amp; AI (IIT Guwahati)  •  ECE (BML Munjal University)</text>
+    <rect x="230" y="172" width="740" height="40" rx="10" fill="#0F172A" fill-opacity="0.62" stroke="#94A3B8" stroke-opacity="0.3" />
+    <text class="term t1" x="600" y="197" text-anchor="middle">&gt;_ Building AI Agents &amp; Full-Stack Edge Systems</text>
+    <text class="term t2" x="600" y="197" text-anchor="middle">&gt;_ OrbitDesk • MindScript • HostelXpress • LifeTrack</text>
+    <text class="term t3" x="600" y="197" text-anchor="middle">&gt;_ Researching LLM-Driven EV Driver Behavior &amp; V2V Systems</text>
+  </g>
+</svg>
